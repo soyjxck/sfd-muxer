@@ -1,4 +1,15 @@
-# SFD Muxer
+<p align="center"><img src="https://raw.githubusercontent.com/soyjxck/sfd-muxer/main/.github/project-header.svg" width="100%" alt="SFD Muxer — CRI SofDec video and audio streams"></p>
+
+<div align="center">
+
+[![PyPI version](https://img.shields.io/pypi/v/sfd-muxer?label=version&color=3574bf&labelColor=282C34)](https://pypi.org/project/sfd-muxer/)
+[![Total PyPI downloads](https://img.shields.io/pepy/dt/sfd-muxer?label=downloads&color=2278c4&labelColor=282C34)](https://pepy.tech/projects/sfd-muxer)
+[![GitHub stars](https://img.shields.io/github/stars/soyjxck/sfd-muxer?style=flat&label=stars&color=e7ac3b&labelColor=282C34)](https://github.com/soyjxck/sfd-muxer/stargazers)
+[![Open issues](https://img.shields.io/github/issues/soyjxck/sfd-muxer?label=issues&color=8658bb&labelColor=282C34)](https://github.com/soyjxck/sfd-muxer/issues)
+[![license MIT](https://img.shields.io/badge/license-MIT-298168?labelColor=282C34)](https://github.com/soyjxck/sfd-muxer/blob/main/pyproject.toml)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-396d9f?labelColor=282C34)](https://pypi.org/project/sfd-muxer/)
+
+</div>
 
 Multiplexer/demultiplexer for the CRI SofDec PS2 cutscene container (`.sfd`).
 
