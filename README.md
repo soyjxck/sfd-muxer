@@ -2,7 +2,11 @@
 
 Multiplexer/demultiplexer for the CRI SofDec PS2 cutscene container (`.sfd`).
 
-If this helped you, consider [buying me a coffee](https://ko-fi.com/soyjack)
+<p align="center">
+  <a href="https://ko-fi.com/soyjack"><img src=".github/buttons/kofi.svg" height="42" alt="Support on Ko-fi"></a>
+  &nbsp;
+  <a href="https://buymeacoffee.com/soyjack"><img src=".github/buttons/coffee.svg" height="42" alt="Buy Me a Coffee"></a>
+</p>
 
 CRI SofDec is the streaming format used for video cutscenes in many PS2 / Dreamcast / GameCube games. It interleaves MPEG-1 video with CRI ADX audio in 0x800-byte sectors. Examples of games shipping `.sfd` cutscenes:
 
